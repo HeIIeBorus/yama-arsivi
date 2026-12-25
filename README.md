@@ -14,6 +14,8 @@ Tam Türkçe karakter (`Ç, ç, Ğ, ğ, İ, ı, Ö, ö, Ş, ş, Ü, ü`) font ya
 
 ## Bağlantılar
 - **Web Arşivi & Arama:** https://heiieborus.github.io/yama-arsivi/
+- **Geliştirdiğim Oyunlar (Katla Demo):** https://heiieborus.github.io/yama-arsivi/oyunlar/katla/
+- **YouTube Kanalı (@Batuhan_RY):** https://www.youtube.com/@Batuhan_RY
 - **Tüm Sürümler (GitHub Releases):** https://github.com/HeIIeBorus/yama-arsivi/releases
 - **Google Sitemap:** https://heiieborus.github.io/yama-arsivi/sitemap.xml
 - **Atom / RSS Beslemesi:** https://heiieborus.github.io/yama-arsivi/feed.xml
