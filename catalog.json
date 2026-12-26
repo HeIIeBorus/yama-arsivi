@@ -1,0 +1,149 @@
+[
+  {
+    "slug": "no-rest-for-the-wicked",
+    "title": "No Rest for the Wicked",
+    "version": "1.0.1",
+    "game_version": "Build 22928553",
+    "engine_code": "unity_il2cpp_moon_loc",
+    "engine_name": "Unity 6 (IL2CPP)",
+    "engine_arch": "IL2CPP Yerel Kanca + SDF Türkçe Font",
+    "engine_group": "unity",
+    "generated_at": "2026-12-25T08:37:10Z",
+    "date_tr": "25 Aralık 2026",
+    "translated_lines": 11563,
+    "unique_strings": 11023,
+    "hard_errors": 0,
+    "steam_app_id": "1371980",
+    "steam_header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/header.jpg",
+    "steam_store_url": "https://store.steampowered.com/app/1371980/",
+    "workshop_url": null,
+    "disclaimer_tr": "Bu Türkçe yama yapay zekâ destekli olarak (Gemini Neon çeviri hattı ve otomatik etiket/sözlük kontrolüyle) hazırlanmıştır. İlk sürüm olduğu için oyun içinde gözden kaçan çeviri hataları, metin taşmaları veya ufak bug'lar olabilir. Karşılaştığınız hataları geri bildirim olarak iletirseniz hızla düzeltip güncelleyebiliriz!",
+    "post_install_note_tr": "Windows'ta oyunu doğrudan başlatabilirsiniz (Ayarlar -> Oynanış -> Dil menüsünde Türkçe / English seçili olarak tüm arayüz, eşyalar, görevler ve altyazılar Türkçe açılır). Steam Deck / Linux kullanıyorsanız Steam Başlatma Seçeneklerine WINEDLLOVERRIDES=\"winhttp=n,b\" %command% ekleyin.",
+    "summary_tr": "No Rest for the Wicked (Moon Studios), 841 yılında Kral Harol'un ölümü ve bin yıldır görülmeyen Salgın'ın (Pestilence) uzak Isola Sacra adasında yeniden patlak vermesiyle başlayan, yağlıboya tablo estetiğinde karanlık ve sert bir aksiyon-RYO'dur. Oyuncu, hayatını Salgın'ı kökünden kazımaya adamış mistik ve suskun bir Cerim savaşçısını yönetir.",
+    "samples": [
+      {
+        "category": "Diyalog",
+        "en": "Mora, did you even see the thing?? It had six legs! And jaws like a... like a...",
+        "tr": "Mora, gördün mü o şeyi?! Altı bacağı vardı! Çenesi de sanki... sanki..."
+      },
+      {
+        "category": "Eşya & Külliyat",
+        "en": "A warrior type class that focuses on in-your-face combos. Trading blows is a plus as it increases damage capabilities. No nonsense axe combos.",
+        "tr": "Yakın mesafe kombolarına odaklanan bir savaşçı sınıfı. Darbe alıp vermek hasar gücünü artırdığı için avantaj sağlar. Gösterişten uzak, acımasız balta komboları."
+      },
+      {
+        "category": "Rehber & Kitap",
+        "en": "The stone masonry is closed due to a cave-in. For those seeking entry, find the historian Elsa near the town square.",
+        "tr": "Taş işçiliği atölyesi göçük nedeniyle kapalıdır. İçeri girmek isteyenler kasaba meydanı yakınlarında tarihçi Elsa'yı bulsun."
+      }
+    ],
+    "installer_exe": {
+      "filename": "no-rest-for-the-wicked_TurkceYama_v1.0.1_Kurucu.exe",
+      "size_bytes": 1006080,
+      "sha256": "a28dcd9b7ea9a3e898c80bb3e5bcc47e1a244ab114d711c9cc6e85f0c327f706"
+    },
+    "manual_zip": {
+      "filename": "no-rest-for-the-wicked_TurkceYama_v1.0.1_Manuel_SteamDeck.zip",
+      "size_bytes": 982753,
+      "sha256": "a7b2124b85ba4a6f039c72805bb692422e87cd181738fa3ec893862d3d48594e"
+    }
+  },
+  {
+    "slug": "queensdomain",
+    "title": "Queen's Domain",
+    "version": "1.0.0",
+    "game_version": "13598",
+    "engine_code": "unreal_ue4_pak",
+    "engine_name": "Unreal Engine 4",
+    "engine_arch": "UE4 Pak v11 + CFF Font",
+    "engine_group": "unreal",
+    "generated_at": "2026-12-20T13:26:38Z",
+    "date_tr": "20 Aralık 2026",
+    "translated_lines": 2390,
+    "unique_strings": 2335,
+    "hard_errors": 0,
+    "steam_app_id": "1799840",
+    "steam_header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/header.jpg",
+    "steam_store_url": "https://store.steampowered.com/app/1799840/",
+    "workshop_url": null,
+    "disclaimer_tr": "Bu Türkçe yama yapay zekâ destekli olarak (Gemini Neon çeviri hattı ve otomatik etiket/sözlük kontrolüyle) hazırlanmıştır. İlk sürüm olduğu için oyun içinde gözden kaçan çeviri hataları, metin taşmaları veya ufak bug'lar olabilir. Karşılaştığınız hataları geri bildirim olarak iletirseniz hızla düzeltip güncelleyebiliriz!",
+    "post_install_note_tr": "Oyunu doğrudan başlatabilirsiniz (_P.pak yaması otomatik yüklenir).",
+    "summary_tr": "Queen's Domain (Freshly Baked Games LLC), King's Field geleneğinden ilham alan; karanlık fantezi ile unutulmuş kadim bilimkurgu/boyutlararası kozmik korkuyu (Dekanima, kadim savaş makineleri, uzay boşluğundan gelen Sipeha ve Kraliçe Siraatsu) harmanlayan birinci şahıs aksiyon-RYO (Dungeon Crawler) oyunudur. Oyuncu, Neasied Adası kıyısına vurduktan sonra kayıp babasını arayan genç bir maceracıyı yönetir.",
+    "samples": [
+      {
+        "category": "Diyalog",
+        "en": "12-7 Oh Wourha, how I long to room with you, my most beloved of Knowledge Keepers. I have searched the tower high and low for the right book to give you, one that would truly show the depth of my feelings!",
+        "tr": "12-7 Ah Wourha, Bilgi Muhafızları arasındaki en sevgili dostum, seninle aynı odayı paylaşmayı ne kadar çok arzuluyorum. Sana duygularımın derinliğini gerçekten gösterecek doğru kitabı bulmak için kuleyi altüst ettim!"
+      },
+      {
+        "category": "Eşya & Külliyat",
+        "en": "There are unapplied Resolution or Window Mode changes. Would you like to apply them?",
+        "tr": "Uygulanmamış Çözünürlük veya Pencere Modu değişiklikleri var. Bunları uygulamak ister misin?"
+      },
+      {
+        "category": "Rehber & Kitap",
+        "en": "A book about preparing food and hosting leisurely activities for humans. Why is it written from this context? No matter, the recipes sound extremely delicious and you would love to try them.",
+        "tr": "İnsanlara yemek hazırlama ve onlar için keyifli etkinlikler düzenleme üzerine bir kitap. Neden bu bakış açısıyla yazılmış ki? Önemi yok; tarifler kulağa son derece lezzetli geliyor ve hepsini denemek istersin."
+      }
+    ],
+    "installer_exe": {
+      "filename": "queensdomain_TurkceYama_v1.0.0_Kurucu.exe",
+      "size_bytes": 232960,
+      "sha256": "4c0362d158412c5c280aea91f3a3c38f8817b61ff9cb0e3ec187b2d824c50ef0"
+    },
+    "manual_zip": {
+      "filename": "queensdomain_TurkceYama_v1.0.0_Manuel_SteamDeck.zip",
+      "size_bytes": 209542,
+      "sha256": "39e3e8c1dac476f2e67d9db9a5276b2aa529c55bbbc28b6c09e0c8208d2b3265"
+    }
+  },
+  {
+    "slug": "rain-world",
+    "title": "Rain World",
+    "version": "1.0.0",
+    "game_version": "v1.11.8",
+    "engine_code": "unity_rainworld_futile",
+    "engine_name": "Unity (Futile / Remix)",
+    "engine_arch": "Remix Mod + Piksel Font",
+    "engine_group": "unity",
+    "generated_at": "2026-12-20T08:08:53Z",
+    "date_tr": "20 Aralık 2026",
+    "translated_lines": 1810,
+    "unique_strings": 1774,
+    "hard_errors": 0,
+    "steam_app_id": "312520",
+    "steam_header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312520/header.jpg",
+    "steam_store_url": "https://store.steampowered.com/app/312520/",
+    "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855147184",
+    "disclaimer_tr": "Bu Türkçe yama yapay zekâ destekli olarak (Gemini Neon çeviri hattı ve otomatik etiket/sözlük kontrolüyle) hazırlanmıştır. İlk sürüm olduğu için oyun içinde gözden kaçan çeviri hataları, metin taşmaları veya ufak bug'lar olabilir. Karşılaştığınız hataları geri bildirim olarak iletirseniz hızla düzeltip güncelleyebiliriz!",
+    "post_install_note_tr": "Oyunu açıp ana menüdeki REMIX sekmesine girin, 'Rain World Türkçe Yama' modunu etkinleştirip APPLY (Uygula) butonuna basın ve oyunu yeniden başlatın.",
+    "summary_tr": "Rain World, çökmüş kadim bir biyomekanik uygarlığın kalıntıları arasında hayatta kalmaya çalışan küçük bir canlının (Sümüklükedi) gözünden anlatılan; yalnız, melankolik, tekinsiz ama derin bir mistisizm taşıyan post-endüstriyel bir ekosistem oyunudur.",
+    "samples": [
+      {
+        "category": "Diyalog",
+        "en": "Populated only by storms, ruins and abominations. It wasn't always thus.",
+        "tr": "Artık yalnızca fırtınalar, harabeler ve ucubeler mesken tutuyor. Eskiden böyle değildi."
+      },
+      {
+        "category": "Eşya & Külliyat",
+        "en": "View, create, or restore from previously backed up save data.",
+        "tr": "Önceden yedeklenen kayıt verilerini görüntüle, oluştur veya geri yükle."
+      },
+      {
+        "category": "Rehber & Kitap",
+        "en": "An expansion adding a new campaign: The Watcher. This expansion includes new regions, creatures, mechanics, items, over 150 tracks of new music and much more.",
+        "tr": "Yeni bir sefer ekleyen genişleme paketi: Gözcü. Bu genişleme; yeni bölgeler, yaratıklar, mekanikler, eşyalar, 150'den fazla yeni müzik parçası ve çok daha fazlasını içerir."
+      }
+    ],
+    "installer_exe": {
+      "filename": "rain-world_TurkceYama_v1.0.0_Kurucu.exe",
+      "size_bytes": 115712,
+      "sha256": "309c6ef6a70d06150c49948580a7431f24ca5437531b1a34f26dffc9146a3a75"
+    },
+    "manual_zip": {
+      "filename": "rain-world_TurkceYama_v1.0.0_Manuel_SteamDeck.zip",
+      "size_bytes": 92211,
+      "sha256": "69d9b1882ef1c6edde092171d7026b52cde6c9e278a0bebc68a235a73ab6923c"
+    }
+  }
+]

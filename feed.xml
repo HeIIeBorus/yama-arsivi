@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>YAMA ARŞİVİ — Türkçe Oyun Yamaları</title>
+  <link href="https://heiieborus.github.io/yama-arsivi/"/>
+  <link href="https://heiieborus.github.io/yama-arsivi/feed.xml" rel="self"/>
+  <updated>2026-12-25T08:37:10Z</updated>
+  <id>https://heiieborus.github.io/yama-arsivi/</id>
+  <entry>
+    <title>No Rest for the Wicked Türkçe Yama v1.0.1</title>
+    <link href="https://heiieborus.github.io/yama-arsivi/yamalar/no-rest-for-the-wicked/"/>
+    <id>https://heiieborus.github.io/yama-arsivi/yamalar/no-rest-for-the-wicked/#1.0.1</id>
+    <updated>2026-12-25T08:37:10Z</updated>
+    <summary>No Rest for the Wicked (Moon Studios), 841 yılında Kral Harol&#x27;un ölümü ve bin yıldır görülmeyen Salgın&#x27;ın (Pestilence) uzak Isola Sacra adasında yeniden patlak vermesiyle başlayan, yağlıboya tablo estetiğinde karanlık ve sert bir aksiyon-RYO&#x27;dur. Oyuncu, hayatını Salgın&#x27;ı kökünden kazımaya adamış mistik ve suskun bir Cerim savaşçısını yönetir.</summary>
+  </entry>
+  <entry>
+    <title>Queen&#x27;s Domain Türkçe Yama v1.0.0</title>
+    <link href="https://heiieborus.github.io/yama-arsivi/yamalar/queensdomain/"/>
+    <id>https://heiieborus.github.io/yama-arsivi/yamalar/queensdomain/#1.0.0</id>
+    <updated>2026-12-20T13:26:38Z</updated>
+    <summary>Queen&#x27;s Domain (Freshly Baked Games LLC), King&#x27;s Field geleneğinden ilham alan; karanlık fantezi ile unutulmuş kadim bilimkurgu/boyutlararası kozmik korkuyu (Dekanima, kadim savaş makineleri, uzay boşluğundan gelen Sipeha ve Kraliçe Siraatsu) harmanlayan birinci şahıs aksiyon-RYO (Dungeon Crawler) oyunudur. Oyuncu, Neasied Adası kıyısına vurduktan sonra kayıp babasını arayan genç bir maceracıyı yönetir.</summary>
+  </entry>
+  <entry>
+    <title>Rain World Türkçe Yama v1.0.0</title>
+    <link href="https://heiieborus.github.io/yama-arsivi/yamalar/rain-world/"/>
+    <id>https://heiieborus.github.io/yama-arsivi/yamalar/rain-world/#1.0.0</id>
+    <updated>2026-12-20T08:08:53Z</updated>
+    <summary>Rain World, çökmüş kadim bir biyomekanik uygarlığın kalıntıları arasında hayatta kalmaya çalışan küçük bir canlının (Sümüklükedi) gözünden anlatılan; yalnız, melankolik, tekinsiz ama derin bir mistisizm taşıyan post-endüstriyel bir ekosistem oyunudur.</summary>
+  </entry>
+</feed>
